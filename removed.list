@@ -1,3 +1,4 @@
-# 删除适配后，安装/开机时从 /data/oplus/uxicons 清理的目录（每行一个）
+# 删除适配后，安装/开机时从 /data/oplus/uxicons 清理的目录
 com.coloros.alarmclock
 com.coloros.calendar
+com.heytap.market

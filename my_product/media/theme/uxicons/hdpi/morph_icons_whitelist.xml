@@ -5,7 +5,6 @@
     <filter-name>morph_icons_whitelist<morph>1</morph></filter-name>
     <package_name>com.nearme.gamecenter<morph>1</morph></package_name>
     <package_name>com.coloros.gallery3d<morph>1</morph><shortcut>1</shortcut><fg_redraw>1</fg_redraw></package_name>
-    <package_name>com.heytap.market<morph>1</morph><shortcut>1</shortcut></package_name>
     <package_name>com.android.settings<morph>1</morph><shortcut>1</shortcut></package_name>
     <package_name>com.android.contacts<morph>1</morph><shortcut>1</shortcut></package_name>
     <package_name>com.android.mms<morph>1</morph><shortcut>1</shortcut></package_name>

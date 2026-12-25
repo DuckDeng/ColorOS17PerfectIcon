@@ -62,7 +62,6 @@
     <icon name="ic_launcher_ohome.png" package="com.oppo.ohome"/>
     <icon name="ic_launcher_ohome.png" package="com.heytap.smarthome"/>
     <icon name="ic_launcher_nearme_market.png" package="com.oppo.market"/>
-    <icon name="ic_launcher_nearme_market.png" package="com.heytap.market"/>
     <icon name="ic_launcher_nearme_cloudservice.png" package="com.nearme.ocloud"/>
     <icon name="ic_launcher_nearme_ulikebeauty.png" package="com.oppo.ubeauty"/>
     <icon name="ic_launcher_nearme_reader.png" package="com.oppo.reader"/>
