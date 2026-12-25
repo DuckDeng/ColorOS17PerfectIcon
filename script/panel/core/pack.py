@@ -251,8 +251,16 @@ def iter_files(exclude_paths: set[Path]):
     """按稳定顺序遍历需要打包的文件。"""
     for dirpath, dirnames, filenames in os.walk(ROOT):
         current = Path(dirpath)
-        # 图标目录单独打包成 icons.zip，不逐个写入模块 zip
+        # 图标目录单独打包成 icons.zip，不逐个写入模块 zip；
+        # 但 icons-* 风格包（含时钟/日历的 fancy_icons 动态图标）必须随模块
+        # 主题目录一起挂载，否则会盖住系统自带的动态图标资源。
         if current == ICON_ROOT or ICON_ROOT in current.parents:
+            if current == ICON_ROOT:
+                for name in sorted(filenames):
+                    if name.startswith("icons-") and not name.endswith(".bak"):
+                        path = current / name
+                        if path.resolve() not in exclude_paths:
+                            yield path, path.relative_to(ROOT)
             continue
         dirnames[:] = sorted(
             d for d in dirnames
