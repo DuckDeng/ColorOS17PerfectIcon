@@ -321,7 +321,6 @@
     <package_name>com.google.android.gms<morph>1</morph></package_name>
     <package_name>com.alibaba.wireless<morph>1</morph></package_name>
     <package_name>com.chinamworld.bocmbci<morph>1</morph></package_name>
-    <package_name>com.unionpay<morph>1</morph></package_name>
     <package_name>com.baidu.netdisk<morph>1</morph></package_name>
     <package_name>com.kuaiduizuoye.scan<morph>1</morph></package_name>
     <package_name>com.tencent.map<morph>1</morph></package_name>
